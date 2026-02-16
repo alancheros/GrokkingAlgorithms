@@ -20,6 +20,8 @@ public class MazeLoaderShould
         // A
         maze.Width.Should().Be(36);
         maze.Height.Should().Be(12);
+        maze.StartPoint.X.Should().Be(1);
+        maze.StartPoint.Y.Should().Be(10);
     }
 
 }
